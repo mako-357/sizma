@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "creo-memories": {
+      "type": "http",
+      "url": "https://mcp.creo-memories.in"
+    },
+    "vantage-point": {
+      "type": "stdio",
+      "command": "vp",
+      "args": ["mcp"]
+    }
+  }
+}
