@@ -1,0 +1,7 @@
+// 最初の種。Phase 0 の住人。
+//
+// この KDL を編集しても、 既に芽吹いた薔薇 (garden.kdl 上の plant) は影響を受けない。
+// 種は植えた瞬間に独立した命を持つ — それが genome 派の道理。
+//
+// Phase 1 で多種類対応・複数 instance・`sizma plant` 介入が来る。
+seed "hello" species="rose"
